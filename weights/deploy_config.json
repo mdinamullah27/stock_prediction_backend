@@ -1,0 +1,64 @@
+{
+  "efficientnet_b0_CT": {
+    "file": "efficientnet_b0_CT.h5",
+    "arch": "efficientnet_b0",
+    "modality": "CT",
+    "input_size": 224,
+    "threshold": 0.76,
+    "seeds": [
+      42,
+      7,
+      2024
+    ],
+    "size_mb": 48.1,
+    "test_metrics": {
+      "accuracy": 0.9527027027027027,
+      "balanced_accuracy": 0.9511584800741427,
+      "macro_f1": 0.9519101332219282,
+      "stroke_precision": 0.953125,
+      "stroke_sensitivity": 0.9384615384615385,
+      "specificity": 0.963855421686747,
+      "roc_auc": 0.9849860982391103,
+      "average_precision": 0.9701444064953176,
+      "tn": 160,
+      "fp": 6,
+      "fn": 8,
+      "tp": 122,
+      "acc_ci95": [
+        0.9256756756756757,
+        0.972972972972973
+      ]
+    }
+  },
+  "efficientnet_b0_MRI": {
+    "file": "efficientnet_b0_MRI.h5",
+    "arch": "efficientnet_b0",
+    "modality": "MRI",
+    "input_size": 224,
+    "threshold": 0.25,
+    "seeds": [
+      42,
+      7,
+      2024
+    ],
+    "size_mb": 48.1,
+    "test_metrics": {
+      "accuracy": 0.979328165374677,
+      "balanced_accuracy": 0.9793245939013964,
+      "macro_f1": 0.9780026146762917,
+      "stroke_precision": 0.9875,
+      "stroke_sensitivity": 0.9793388429752066,
+      "specificity": 0.9793103448275862,
+      "roc_auc": 0.9964662296950699,
+      "average_precision": 0.9980710592816413,
+      "tn": 142,
+      "fp": 3,
+      "fn": 5,
+      "tp": 237,
+      "acc_ci95": [
+        0.9638242894056848,
+        0.9922480620155039
+      ]
+    }
+  }
+}

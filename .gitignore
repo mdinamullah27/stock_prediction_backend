@@ -1,0 +1,118 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# ==============================
+# Virtual Environments
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+service-account.json
+
+# ==============================
+# FastAPI / Backend
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+instance/
+
+# ==============================
+# Machine Learning / AI
+# ==============================
+models/
+checkpoints/
+
+wandb/
+mlruns/
+runs/
+lightning_logs/
+
+# ==============================
+# Datasets
+# ==============================
+data/
+datasets/
+raw_data/
+processed_data/
+*.csv
+*.parquet
+*.feather
+*.zip
+*.tar
+*.gz
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ==============================
+# IDE / Editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Logs / Temporary Files
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+.cache/
+*.tmp
+
+# ==============================
+# Node.js (if using frontend)
+# ==============================
+node_modules/
+.next/
+.nuxt/
+dist/
+coverage/
+
+# ==============================
+# Database
+# ==============================
+*.sqlite3
+*.db
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Desktop.ini

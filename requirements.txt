@@ -1,0 +1,23 @@
+# Stroke prediction backend dependencies.
+# torch/torchvision are pulled from the CPU wheel index (small install, works on
+# CPU-only machines). If a compatible CUDA GPU is present the same wheels run on
+# GPU when the drivers are available; to force CUDA builds install torch from
+# https://pytorch.org/get-started/locally/ instead.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+python-multipart>=0.0.9,<1.0
+python-dotenv>=1.0,<2.0
+pydantic>=2.7,<3.0
+
+torch>=2.2,<3.0
+torchvision>=0.17,<1.0
+
+numpy>=1.26,<3.0
+pillow>=10.3,<12.0
+h5py>=3.10,<4.0
+matplotlib>=3.8,<4.0
+
+# Conversational AI assistant (Groq) — API key stays in .env, never in the browser
+groq>=1.7,<2.0
