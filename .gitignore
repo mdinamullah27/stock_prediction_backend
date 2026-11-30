@@ -48,7 +48,7 @@ instance/
 # ==============================
 # Machine Learning / AI
 # ==============================
-models/
+
 checkpoints/
 
 wandb/
