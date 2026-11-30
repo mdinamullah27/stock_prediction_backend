@@ -8,7 +8,7 @@ from typing import Optional
 from ..core.config import Settings
 from ..utils.weights import WeightStatus, resolve_weights
 from .stroke_inference import StrokeEnsemble
-
+from .stroke_inference import StrokeEnsemble, configure_cpu_threads
 logger = logging.getLogger("stroke.registry")
 
 MODALITIES = ("CT", "MRI")
@@ -37,6 +37,8 @@ class ModelRegistry:
 
     # ------------------------------------------------------------------ setup
     def load(self) -> None:
+        configure_cpu_threads(1)
+
         self.weight_status = resolve_weights(self.settings)
 
         requested = self.settings.device
